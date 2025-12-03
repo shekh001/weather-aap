@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    
+   <div class="container">
+      <div class="weather-app">
+        <h1>Weather App</h1>
+        <div class="search-box">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Enter city name..."
+            id="cityInput"
+          />
+          <button class="search-btn" id="searchBtn">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="weather-info" id="weatherInfo">
+          <div class="city-name" id="cityName">Search for a city</div>
+          <div class="temperature" id="temperature"></div>
+          <div class="weather-desc" id="weatherDesc"></div>
+          <div class="weather-details">
+            <div class="detail-item">
+              <span class="detail-label">Feels Like</span>
+              <span class="detail-value" id="feelsLike">--</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Humidity</span>
+              <span class="detail-value" id="humidity">--</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Wind Speed</span>
+              <span class="detail-value" id="windSpeed">--</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="error-message" id="errorMessage"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
